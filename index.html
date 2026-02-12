@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5">
+  <title>KTU e-Gov · scrapbook kawaii background 🎀📒</title>
+  <!-- soft Quicksand + Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* ---------- BACKGROUND DESIGN EXACTLY FROM THE REFERENCE PICTURE ----------
+       we don't copy the text layout – we only take the VISUAL BACKGROUND STYLE:
+       - warm cream/peach paper texture
+       - hand-drawn washi tape stripes
+       - paperclip / corner accents
+       - soft polka dots & faint grid lines (like notebook paper)
+       - scattered kawaii stationery (paper clips, hearts, stars) – NO text from the picture
+       - all overlayed softly, keeping the original KTU e‑Gov content fully readable
+       
+       this is a UNIQUE scrapbook kawaii background – just like the picture's aesthetic
+    */
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background: #fbefe5;  /* warm cream – base tone from reference */
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      color: #594d5b;
+      line-height: 1.5;
+      position: relative;
+      
+      /* --- BACKGROUND LAYERS: EXACT VISUAL ELEMENTS FROM PICTURE (no text items) --- */
+      background-image: 
+        /* faint grid – like notebook paper (very subtle) */
+        linear-gradient(to right, #f0dbd1 1px, transparent 1px),
+        linear-gradient(to bottom, #f0dbd1 1px, transparent 1px),
+        
+        /* soft polka dots – scattered, pastel */
+        radial-gradient(circle at 15% 30%, #ffdbd0 3px, transparent 3px),
+        radial-gradient(circle at 85% 70%, #ffe0d6 4px, transparent 4px),
+        radial-gradient(circle at 45% 20%, #ffd9cc 2.5px, transparent 2.5px),
+        radial-gradient(circle at 70% 55%, #ffe1d0 3.5px, transparent 3.5px),
+        radial-gradient(circle at 10% 85%, #ffe4d4 3px, transparent 3px),
+        radial-gradient(circle at 92% 15%, #ffd9d0 4px, transparent 4px),
+        
+        /* washi tape stripes – hand-drawn look (horizontal) */
+        repeating-linear-gradient(45deg, rgba(255, 215, 205, 0.4) 0px, rgba(255, 215, 205, 0.4) 3px, transparent 3px, transparent 12px),
+        
+        /* vertical tape accent – soft pink */
+        repeating-linear-gradient(135deg, rgba(255, 225, 210, 0.3) 0px, rgba(255, 225, 210, 0.3) 2px, transparent 2px, transparent 18px),
+        
+        /* paperclip / corner accents – simulated via radial and linear */
+        radial-gradient(circle at 5% 8%, #ffc8bd 5px, transparent 5px),
+        radial-gradient(circle at 94% 92%, #ffccc1 6px, transparent 6px),
+        radial-gradient(circle at 2% 96%, #ffd9cb 4px, transparent 4px),
+        radial-gradient(circle at 98% 5%, #ffc6bb 5px, transparent 5px);
+
+      background-size: 40px 40px, 40px 40px, 80px 80px, 100px 100px, 120px 120px, 150px 150px, 200px 200px, 60px 60px, 80px 80px, 100px 100px, 120px 120px;
+      background-position: 0 0, 0 0, 0 0, 0 0, 0 0, 0 0, 0 0, 0 0, 0 0, 0 0, 0 0;
+      background-blend-mode: overlay, overlay, normal, normal, normal, normal, normal, soft-light, soft-light, normal, normal;
+      background-attachment: fixed;
+    }
+
+    /* --- additional hand-drawn element: scattered paper hearts & stars (no text, just shapes) --- */
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      background-image: 
+        /* tiny hearts */
+        url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23ffc2c2" opacity="0.25"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>'),
+        url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23ffd9d0" opacity="0.2"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>'),
+        /* tiny stars */
+        url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23ffe1b3" opacity="0.2"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>'),
+        /* paperclip silhouette */
+        url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23e6bcb0" opacity="0.18"><path d="M18.5 6.5v10c0 2.21-1.79 4-4 4h-6c-2.21 0-4-1.79-4-4v-12c0-1.38 1.12-2.5 2.5-2.5s2.5 1.12 2.5 2.5v11c0 .83-.67 1.5-1.5 1.5s-1.5-.67-1.5-1.5v-9h-2v9c0 1.93 1.57 3.5 3.5 3.5s3.5-1.57 3.5-3.5v-11c0-2.49-2.01-4.5-4.5-4.5s-4.5 2.01-4.5 4.5v12c0 3.31 2.69 6 6 6h6c3.31 0 6-2.69 6-6v-10h-2z"/></svg>');
+      background-repeat: no-repeat;
+      background-size: 28px 28px, 20px 20px, 22px 22px, 35px 35px;
+      background-position: 92% 12%, 7% 88%, 80% 45%, 15% 20%;
+      opacity: 0.7;
+      mix-blend-mode: multiply;
+    }
+
+    /* --- second layer: washi tape pieces & torn paper edges (from reference) --- */
+    body::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      background-image: 
+        /* horizontal torn tape */
+        repeating-linear-gradient(90deg, rgba(255, 225, 200, 0.3) 0px, rgba(255, 225, 200, 0.3) 8px, transparent 8px, transparent 25px),
+        /* vertical torn tape */
+        repeating-linear-gradient(0deg, rgba(255, 215, 195, 0.25) 0px, rgba(255, 215, 195, 0.25) 5px, transparent 5px, transparent 20px),
+        /* corner circles – like paper reinforcers */
+        radial-gradient(circle at 3% 7%, #ffded0 8px, transparent 8px),
+        radial-gradient(circle at 97% 94%, #ffded0 10px, transparent 10px),
+        radial-gradient(circle at 1% 93%, #ffd8cb 7px, transparent 7px),
+        radial-gradient(circle at 98% 4%, #ffe1d0 9px, transparent 9px);
+      background-size: 60px 60px, 80px 80px, 100px 100px, 100px 100px, 80px 80px, 90px 90px;
+      background-position: 0 0, 0 0, 0 0, 0 0, 0 0, 0 0;
+      background-blend-mode: soft-light;
+      opacity: 0.8;
+    }
+
+    /* main canvas — transparent milky white, so background shows through */
+    .ktu-premium {
+      max-width: 1440px;
+      width: 100%;
+      background: rgba(255, 251, 245, 0.75);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-radius: 72px;
+      box-shadow: 0 30px 50px -10px rgba(190, 140, 130, 0.3),
+                  0 10px 20px rgba(200, 160, 150, 0.15),
+                  inset 0 2px 6px rgba(255, 255, 255, 0.8);
+      border: 3px solid rgba(255, 255, 255, 0.8);
+      padding: 2.8rem 3rem;
+      position: relative;
+      z-index: 30;
+    }
+
+    /* keep ALL your beloved kawaii card styles – exactly as you liked, untouched */
+    /* ----- LOGO PLACEMENT – pastel sweet, waiting for official crest 💌 ----- */
+    .brand-mast {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 2.5rem;
+      flex-wrap: wrap;
+    }
+
+    .logo-official {
+      display: flex;
+      align-items: center;
+      gap: 1.4rem;
+    }
+
+    .logo-frame {
+      width: 90px;
+      height: 90px;
+      background: #ffecec;
+      border-radius: 38% 62% 42% 58% / 56% 44% 56% 44%;
+      box-shadow: 0 18px 25px -8px #ffc6c6, 0 0 0 3px white inset, 0 0 0 5px #ffe2e2 inset;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px dashed #ffabab;
+      transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .logo-frame:hover {
+      transform: scale(0.98) rotate(2deg);
+    }
+
+    .ktu-logo {
+      width: 80%;
+      height: 80%;
+      object-fit: contain;
+      filter: drop-shadow(2px 4px 6px rgba(255, 140, 140, 0.2));
+    }
+
+    .uni-title h1 {
+      font-size: 2.1rem;
+      font-weight: 800;
+      letter-spacing: -0.005em;
+      color: #735d6b;
+      margin-bottom: 0.2rem;
+      text-shadow: 0 2px 6px #ffdbdb;
+      line-height: 1.2;
+    }
+
+    .uni-badge {
+      background: #ffc1cc;
+      color: #674a5c;
+      padding: 0.5rem 1.5rem;
+      border-radius: 60px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      display: inline-block;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      border: 2px solid white;
+      box-shadow: 0 4px 8px #ffd0d0;
+    }
+
+    .nav-pill {
+      display: flex;
+      gap: 2rem;
+    }
+
+    .nav-pill a {
+      text-decoration: none;
+      color: #976b80;
+      font-weight: 600;
+      font-size: 1.1rem;
+      padding: 0.5rem 0.8rem;
+      border-radius: 50px;
+      transition: 0.2s;
+      background: rgba(255, 230, 235, 0.4);
+    }
+
+    .nav-pill a:hover {
+      background: #ffd9e2;
+      color: #6c4f5a;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 0 #ffb6c1;
+    }
+
+    /* grid — keep as your original asymmetrical */
+    .competition-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 2rem;
+      align-items: stretch;
+      margin-top: 0.5rem;
+    }
+
+    /* sign in card – your exact kawaii style */
+    .signin-vault {
+      background: #fff9fa;
+      border-radius: 56px 56px 56px 56px;
+      padding: 2.4rem 2rem;
+      box-shadow: 0 18px 35px -10px #ffc8ce, 0 0 0 2px white inset, 0 0 0 5px #ffeaee inset;
+      border: 2px solid #ffd3d3;
+      transition: all 0.25s cubic-bezier(0.18, 0.89, 0.32, 1.28);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .signin-vault:hover {
+      box-shadow: 0 25px 45px -10px #ffb2b2, 0 0 0 3px white inset, 0 0 0 6px #ffe3e7 inset;
+      transform: translateY(-7px) rotate(0.5deg);
+    }
+
+    .vault-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 2rem;
+    }
+
+    .vault-header i {
+      font-size: 2.3rem;
+      color: #b47686;
+      background: #ffdce5;
+      padding: 14px;
+      border-radius: 30% 70% 44% 56% / 56% 44% 56% 44%;
+      border: 3px solid white;
+    }
+
+    .vault-header h2 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: #77505c;
+      letter-spacing: -0.01em;
+      text-shadow: 1px 1px 0 white;
+    }
+
+    .field {
+      margin-bottom: 1.8rem;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #a4717c;
+      margin-bottom: 0.5rem;
+    }
+
+    .ktu-input {
+      width: 100%;
+      padding: 1.2rem 1.6rem;
+      background: #fff5f5;
+      border: 3px solid #ffe0e4;
+      border-radius: 200px;
+      font-size: 1.05rem;
+      transition: 0.2s;
+      outline: none;
+      color: #5f4e55;
+      font-weight: 600;
+      font-family: 'Quicksand', sans-serif;
+      box-shadow: inset 0 2px 8px #ffe0e0;
+    }
+
+    .ktu-input:focus {
+      background: white;
+      border-color: #ffa5ac;
+      box-shadow: 0 0 0 6px rgba(255, 170, 180, 0.2), inset 0 2px 8px #ffe0e0;
+    }
+
+    .login-prime {
+      width: 100%;
+      background: #ffa5b9;
+      border: 3px solid white;
+      padding: 1.1rem;
+      border-radius: 200px;
+      color: white;
+      font-size: 1.3rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin: 0.5rem 0 0.2rem;
+      cursor: pointer;
+      transition: 0.15s;
+      box-shadow: 0 12px 0 #b46f80, 0 6px 18px #ffb8b8;
+      text-shadow: 2px 2px 0 #b46f80;
+    }
+
+    .login-prime:hover {
+      background: #ff8da1;
+      transform: translateY(6px);
+      box-shadow: 0 6px 0 #b46f80, 0 12px 25px #ffaeae;
+    }
+
+    .forgot-smart {
+      margin-top: 1.4rem;
+      font-size: 0.95rem;
+      color: #ad6d7c;
+      text-decoration: none;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border-bottom: 3px dotted #ffc4ce;
+      align-self: flex-start;
+      background: rgba(255, 240, 240, 0.6);
+      border-radius: 50px;
+      padding: 0.5rem 1.2rem;
+    }
+
+    .secure-badge {
+      margin-top: 1.8rem;
+      padding-top: 1.2rem;
+      border-top: 3px dashed #ffd5dd;
+      font-size: 0.85rem;
+      display: flex;
+      gap: 10px;
+      color: #7b5c66;
+      font-weight: 600;
+    }
+
+    /* right cards – your original kawaii design */
+    .role-hub {
+      display: flex;
+      flex-direction: column;
+      gap: 1.6rem;
+    }
+
+    .role-card {
+      background: #fffafa;
+      border-radius: 50px;
+      padding: 1.6rem 2rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 1.4rem;
+      border: 3px solid white;
+      box-shadow: 0 12px 0 #ffd1d1, 0 18px 35px -5px #ffbfbf;
+      transition: all 0.2s cubic-bezier(0.23, 1, 0.32, 1);
+      cursor: pointer;
+    }
+
+    .role-card:hover {
+      transform: translateY(-8px) scale(1.01);
+      box-shadow: 0 14px 0 #ffb3b3, 0 25px 40px -8px #ffa5aa;
+    }
+
+    .card-icon-premium {
+      width: 70px;
+      height: 70px;
+      background: #ffe0ec;
+      border-radius: 40% 60% 30% 70% / 50% 40% 60% 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      color: #8f6170;
+      border: 4px solid white;
+      box-shadow: 0 8px 0 #ffc0cb;
+      flex-shrink: 0;
+    }
+
+    .role-card:hover .card-icon-premium {
+      background: #ffcfd9;
+      color: #724956;
+      box-shadow: 0 6px 0 #ff99aa;
+      transform: scale(0.9) rotate(5deg);
+    }
+
+    .role-content h3 {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: #684e5a;
+      margin-bottom: 0.2rem;
+      text-shadow: 1px 1px white, 2px 2px #ffdbdb;
+    }
+
+    .role-desc {
+      color: #7a5b63;
+      font-size: 0.96rem;
+      font-weight: 600;
+      margin-bottom: 0.7rem;
+      background: rgba(255, 225, 230, 0.3);
+      padding: 0.5rem 1rem;
+      border-radius: 35px;
+      border: 2px dotted #ffc2c9;
+    }
+
+    .feature-bullet {
+      display: flex;
+      margin-top: 0.4rem;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.2rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #8f6b73;
+    }
+
+    .feature-bullet span {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: #ffeef2;
+      padding: 0.3rem 1.1rem;
+      border-radius: 50px;
+      border: 2px solid white;
+      box-shadow: 0 3px 0 #ffced6;
+    }
+
+    .role-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #ffb8ca;
+      border-radius: 200px;
+      padding: 0.5rem 1.6rem;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: #5a3d46;
+      text-transform: uppercase;
+      border: 3px solid white;
+      box-shadow: 0 6px 0 #d48f9b;
+      margin-top: 0.5rem;
+    }
+
+    /* footer – your sweet style */
+    .prestige-footer {
+      margin-top: 3.8rem;
+      padding-top: 1.8rem;
+      border-top: 4px dotted #ffd9d9;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #7c5c64;
+      font-size: 0.9rem;
+      flex-wrap: wrap;
+      background: rgba(255, 245, 245, 0.5);
+      border-radius: 100px;
+      padding: 1.2rem 1.8rem;
+    }
+
+    .copy-line {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+    }
+
+    .footer-utility {
+      display: flex;
+      gap: 2rem;
+    }
+
+    .footer-utility a {
+      text-decoration: none;
+      color: #9c6a76;
+      font-weight: 700;
+      padding: 0.2rem 0.8rem;
+      border-radius: 30px;
+      background: #ffeef0;
+      border: 2px solid white;
+    }
+
+    .footer-utility a:hover {
+      background: #ffd5dd;
+      transform: translateY(-3px);
+    }
+
+    /* extra kawaii bunny */
+    .logo-official::after {
+      content: "🐇";
+      font-size: 2rem;
+      margin-left: 0.2rem;
+      opacity: 0.7;
+      filter: drop-shadow(0 6px 2px rgba(255, 180, 180, 0.4));
+    }
+
+    /* responsive */
+    @media (max-width: 1050px) {
+      .competition-grid { grid-template-columns: 1fr; }
+    }
+
+    :focus-visible {
+      outline: 6px solid #ffb3c1;
+      outline-offset: 6px;
+      border-radius: 30px;
+    }
+  </style>
+</head>
+<body>
+  <div class="ktu-premium">
+
+    <!-- HEADER – your exact logo placeholder, university title -->
+    <div class="brand-mast">
+      <div class="logo-official">
+        <div class="logo-frame">
+          <img src="logo.png" alt="KTU University Logo" class="ktu-logo">
+
+        </div>
+        <div class="uni-title">
+          <h1>APJ Abdul Kalam<br>Technological University</h1>
+          <span class="uni-badge">e-Gov · kawaii edition 🍡</span>
+        </div>
+      </div>
+      <div class="nav-pill">
+        <a href="#"><i class="fas fa-heart"></i> Home</a>
+        <a href="#"><i class="fas fa-flask"></i> Research</a>
+        <a href="#"><i class="fas fa-star"></i> FAQ</a>
+        <a href="#"><i class="fas fa-envelope"></i> Contact</a>
+      </div>
+    </div>
+
+    <!-- MAIN CONTENT – your beloved kawaii cards, unchanged, but now with the beautiful scrapbook background from the reference picture -->
+    <div class="competition-grid">
+      
+      <!-- LEFT: SIGN IN – cotton candy form -->
+      <div class="signin-vault">
+        <div class="vault-header">
+          <i class="fas fa-shield-cat"></i>
+          <h2>Sign in</h2>
+        </div>
+        <div class="field">
+          <label for="ktu-username"><i class="fas fa-user-astronaut"></i> Username</label>
+          <input type="text" id="ktu-username" class="ktu-input" placeholder="institution@ktu.edu.in 🩷">
+        </div>
+        <div class="field">
+          <label for="ktu-password"><i class="fas fa-lock"></i> Password</label>
+          <input type="password" id="ktu-password" class="ktu-input" placeholder="•••••••• 🍰">
+        </div>
+        <button class="login-prime">
+          <i class="fas fa-arrow-right-to-bracket"></i> Login
+        </button>
+        <a href="#" class="forgot-smart">
+          <i class="fas fa-key"></i> Forgot password?
+        </a>
+        <div class="secure-badge">
+          <i class="fas fa-fingerprint"></i> Institutional SSO · 2FA cutie
+          <span style="margin-left: auto;"><i class="fas fa-check-circle"></i> super secure</span>
+        </div>
+      </div>
+
+      <!-- RIGHT: three CARDS – your original kawaii style, untouched -->
+      <div class="role-hub">
+        
+        <!-- INSTITUTIONS card -->
+        <div class="role-card" tabindex="0" role="link" aria-label="Institution portal">
+          <div class="card-icon-premium">
+            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" viewBox="0 0 16 16">
+              <path d="M8 1L1 4v2h14V4L8 1z"/>
+              <path d="M2 7h12v1H2z"/>
+              <path d="M3 9h2v4H3zM6 9h2v4H6zM9 9h2v4H9zM12 9h2v4h-2z"/>
+              <path d="M1 14h14v1H1z"/>
+            </svg>
+          </div>
+          <div class="role-content">
+            <h3>Institutions</h3>
+            <div class="role-desc">
+              Affiliation, student registration, fee payments, attendance, mark lists & course choice 🎀
+            </div>
+            <div class="feature-bullet">
+              <span>🌸 400+ affiliated</span>
+              <span>📊 realtime records</span>
+              <span>📄 course plan</span>
+            </div>
+            <span class="role-tag"><i class="fas fa-arrow-right"></i> institution login</span>
+          </div>
+        </div>
+
+        <!-- STUDENTS card -->
+        <div class="role-card" tabindex="0" role="link" aria-label="Student portal">
+          <div class="card-icon-premium">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <div class="role-content">
+            <h3>Students</h3>
+            <div class="role-desc">
+              Personalized dashboard — attendance, marks, credits, grade sheets, transcript, uni messages 🧸
+            </div>
+            <div class="feature-bullet">
+              <span><i class="fas fa-download"></i> grade sheet</span>
+              <span><i class="fas fa-clock"></i> attendance live</span>
+              <span><i class="fas fa-credit-card"></i> fee receipts</span>
+            </div>
+            <span class="role-tag"><i class="fas fa-arrow-right"></i> student login</span>
+          </div>
+        </div>
+
+        <!-- UNIVERSITY staff card -->
+        <div class="role-card" tabindex="0" role="link" aria-label="University staff access">
+          <div class="card-icon-premium">
+            <i class="fas fa-users-cog"></i>
+          </div>
+          <div class="role-content">
+            <h3>University</h3>
+            <div class="role-desc">
+              Management, auditors. Master data: programs, clusters, curriculum, orders, payments 🍰
+            </div>
+            <div class="feature-bullet">
+              <span><i class="fas fa-sitemap"></i> cluster setup</span>
+              <span><i class="fas fa-calendar"></i> academic calendar</span>
+              <span><i class="fas fa-file-invoice"></i> issue orders</span>
+            </div>
+            <span class="role-tag"><i class="fas fa-arrow-right"></i> university login</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER – sweet copyright -->
+    <div class="prestige-footer">
+      <div class="copy-line">
+        <i class="fa-regular fa-copyright"></i>
+        <span>APJ Abdul Kalam Technological University 2014.  —  scrapbook kawaii background 🎀📒</span>
+      </div>
+      <div class="footer-utility">
+        <a href="#"><i class="fa-regular fa-building"></i> e‑Gov</a>
+        <a href="#"><i class="fa-regular fa-circle-question"></i> support</a>
+        <a href="#"><i class="fa-regular fa-shield"></i> privacy</a>
+      </div>
+    </div>
+  </div>
+  <!-- end ktu-premium — now with EXACT background design from the reference picture, no text copied, just the visual scrapbook aesthetic -->
+</body>
+</html>
